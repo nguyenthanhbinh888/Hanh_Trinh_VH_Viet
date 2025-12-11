@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a26812c7a4507547b625dff00ef2336, type: 3}
+  m_Name: NPC1Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: "\xD4ng L\xE3o"
+  npcPortrait: {fileID: -3441593528937447090, guid: 85695730840b9574ba5e789b8d4a84a2, type: 3}
+  dialogueLines:
+  - "Con \u0111\u1EBFn \u0111\xFAng l\xFAc l\u1EAFm. L\xE0ng \u0111ang chu\u1EA9n
+    b\u1ECB l\xE0m l\u1EC5 d\xE2ng Hai B\xE0 Tr\u01B0ng tr\u01B0\u1EDBc gi\u1EDD
+    kh\u1EDFi ngh\u0129a. Con c\xF3 mu\u1ED1n gi\xFAp ta m\u1ED9t tay kh\xF4ng?"
+  - "T\u1ED1t l\u1EAFm. \u0110\u1EC3 l\xE0m l\u1EC5 th\u1EADt trang nghi\xEAm, ta
+    c\u1EA7n \u0111\u1EE7 l\u1EC5 v\u1EADt c\u1EE7a ngh\u0129a qu\xE2n."
+  - "Con h\xE3y \u0111i quanh l\xE0ng v\xE0 thu th\u1EADp: \u2013 Thanh gi\xE1o tre
+    \u2013 Khi\xEAn g\u1ED7 l\xE0ng chi\u1EBFn \u2013 C\u1EDD hi\u1EC7u kh\u1EDFi
+    ngh\u0129a \u2013 \u0110\xE8n tre c\xFAng t\u1EBF \u2013 Th\u1EBB tre m\u1EADt
+    l\u1EC7nh Khi c\xF3 \u0111\u1EE7, quay l\u1EA1i \u0111\xE2y, ta s\u1EBD b\xE0y
+    b\xE0n t\u1EBF gi\u1EEFa s\xE2n l\xE0ng."
+  - "Con nh\u1EDB k\u1EF9 nh\xE9: ph\u1EA3i mang \u0111\u1EE7 5 l\u1EC5 v\u1EADt
+    th\xEC l\u1EC5 d\xE2ng Hai B\xE0 Tr\u01B0ng m\u1EDBi tr\u1ECDn v\u1EB9n. Gi\xE1o
+    tre, khi\xEAn g\u1ED7, c\u1EDD hi\u1EC7u, \u0111\xE8n tre v\xE0 th\u1EBB tre
+    m\u1EADt l\u1EC7nh. C\u1EE9 t\u1EEB t\u1EEB nh\u01B0ng \u0111\u1EEBng b\u1ECF
+    cu\u1ED9c"
+  - "Ta th\u1EA5y con \u0111\xE3 mang \u0111\u1EE7 l\u1EC5 v\u1EADt r\u1ED3i, r\u1EA5t
+    t\u1ED1t! \u0110\u1EC3 ta b\xE0y b\xE0n t\u1EBF gi\u1EEFa s\xE2n l\xE0ng, con
+    h\xE3y t\u1EDBi \u0111\xF3 d\xE2ng l\u1EC5 v\xE0 l\u1EAFng nghe c\xE2u chuy\u1EC7n
+    v\u1EC1 Hai B\xE0 Tr\u01B0ng. Sau khi xong, con h\xE3y ra b\u1EDD su\u1ED1i ph\xEDa
+    \u0111\xF4ng l\xE0ng, g\u1EB7p C\xF4 L\u1EC7 Th\u1EE7y. C\xF4 \u1EA5y s\u1EBD
+    h\u1ECFi con v\xE0i \u0111i\u1EC1u xem con c\xF2n nh\u1EDB \u0111\u01B0\u1EE3c
+    nh\u1EEFng g\xEC."
+  - "Kh\xF4ng sao. Khi n\xE0o con s\u1EB5n s\xE0ng th\xEC quay l\u1EA1i g\u1EB7p
+    ta, l\u1EC5 d\xE2ng Hai B\xE0 Tr\u01B0ng v\u1EABn lu\xF4n ch\u1EDD t\u1EA5m l\xF2ng
+    c\u1EE7a con."
+  autoProgressLines: 010000000000
+  endDialogueLines: 000001010101
+  autoProgressDelay: 10
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 675db3222dfe7b741bbb766e33862194, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - "Con mu\u1ED1n gi\xFAp"
+    - "\u0110\u1EC3 khi kh\xE1c"
+    nextDialogueIndexes: 0100000005000000
+    givesQuest: 0100
+  questInProgressIndex: 3
+  questCompletedIndex: 4
+  quest: {fileID: 11400000, guid: ac5b3495f494f614cb1799b3aa5f3ac4, type: 2}

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a26812c7a4507547b625dff00ef2336, type: 3}
+  m_Name: NPCDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: "H\u1ECDc Gi\u1EA3 Gi\xE0"
+  npcPortrait: {fileID: -5216251134392719251, guid: 90be1275b72b020468033fc74aefe7bd, type: 3}
+  dialogueLines:
+  - "ch\xE0o con"
+  - "\u0111ang t\xECm th\u1EBB tre \xE0 ?"
+  - "h\xECnh nh\u01B0 ta th\u1EA5y n\xF3 \u1EDF \u0111\u1EB1ng sau c\u0103n nh\xE0
+    r\u01A1m \u0111\u1EB1ng kia"
+  - "con h\xE3y \u0111\u1EBFn \u0111\xF3 t\xECm xem"
+  - "oh, v\u1EADy con \u0111i d\u1EA1o ti\u1EBFp \u0111i ."
+  autoProgressLines: 0100000000
+  endDialogueLines: 0000000101
+  autoProgressDelay: 10
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - "v\xE2ng \u1EA1 "
+    - "kh\xF4ng con ch\u1EC9 \u0111i d\u1EA1o th\xF4i"
+    nextDialogueIndexes: 0200000004000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}

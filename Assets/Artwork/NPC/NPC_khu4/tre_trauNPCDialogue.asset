@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a26812c7a4507547b625dff00ef2336, type: 3}
+  m_Name: tre_trauNPCDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: "Tr\u1EBB tr\xE2u"
+  npcPortrait: {fileID: -8551227739338263965, guid: 63875f29c2dcd39429a3fdf32f0d30eb, type: 3}
+  dialogueLines:
+  - "Huynh \u01A1i, huynh c\u0169ng \u0111i gi\xFAp chu\u1EA9n b\u1ECB kh\u1EDFi
+    ngh\u0129a \xE0?"
+  - "M\u1EA5y thanh gi\xE1o tre t\u1EE5i con hay t\u1EADp vung th\u1EED \u1EDF c\xE1nh
+    \u0111\u1ED3ng ph\xEDa b\xEAn ph\u1EA3i l\xE0ng."
+  - "C\xF3 m\u1ED9t c\xE2y gi\xE1o b\u1ECB c\u1EAFm qu\xEAn l\u1EA1i g\u1EA7n \u0111\xE1m
+    tr\xE2u \u0111ang g\u1EB7m c\u1ECF, s\xE1t l\u1ED1i m\xF2n."
+  - "Huynh c\u1EE9 men theo \u0111\u01B0\u1EDDng \u0111\u1EA5t sang b\xEAn ph\u1EA3i,
+    th\u1EA5y tr\xE2u v\u1EDBi bia t\u1EADp l\xE0 t\u1EDBi."
+  - "Nh\u1EB7t gi\xE1o xong nh\u1EDB coi ch\u1EEBng \u0111\u1EA7u nh\u1ECDn, k\u1EBBo
+    b\u1ECB x\u01B0\u1EDBc tay \u0111\xF3!"
+  - "t\u1EA1m bi\u1EC7t anh "
+  autoProgressLines: 000000000000
+  endDialogueLines: 000000000101
+  autoProgressDelay: 10
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - "\u1EEA, anh \u0111ang t\xECm thanh gi\xE1o tre \u0111\u1EC3 mang v\u1EC1 l\xE0ng"
+    - "Anh ch\u1EC9 d\u1EA1o ch\u01A1i th\xF4i, ch\xFA c\u1EE9 tr\xF4ng tr\xE2u ti\u1EBFp
+      nh\xE9"
+    nextDialogueIndexes: 0100000005000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}

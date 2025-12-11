@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a26812c7a4507547b625dff00ef2336, type: 3}
+  m_Name: NPCDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: "Anh l\xEDnh g\xE1c \u0111\xECnh"
+  npcPortrait: {fileID: 4889717872943934740, guid: 515edcfac1037104da06cc96e47b9ac4, type: 3}
+  dialogueLines:
+  - "Ch\xE0o c\u1EADu. \u0110ang \u0111i t\xECm l\u1EC5 v\u1EADt cho \xF4ng l\xE3o
+    \xE0?"
+  - "C\u1EDD hi\u1EC7u kh\u1EDFi ngh\u0129a kh\xF4ng ph\u1EA3i \u0111\u1ED3 ai c\u0169ng
+    \u0111\u01B0\u1EE3c ch\u1EA1m v\xE0o \u0111\xE2u."
+  - "B\u1ECDn ta c\u1EAFm n\xF3 \u1EDF ch\u1ED7 d\u1EC5 nh\xECn \u0111\u1EC3 m\u1ED7i
+    l\u1EA7n t\u1EADp h\u1EE3p qu\xE2n \u0111\u1EC1u th\u1EA5y"
+  - "C\u1EADu th\u1EED l\xEAn kho\u1EA3ng s\xE2n tr\u01B0\u1EDBc \u0111\xECnh, g\u1EA7n
+    g\u1ED1c c\xE2y l\u1EDBn m\xE0 t\xECm xem"
+  - "Nh\xECn k\u1EF9 quanh gi\xE1 tre d\u1EF1ng b\xEAn \u0111\u01B0\u1EDDng m\xF2n
+    d\u1EABn v\xE0o \u0111\xECnh l\xE0 th\u1EA5y l\xE1 c\u1EDD th\xF4i"
+  - "v\u1EADy th\xEC t\u1EA1m bi\u1EC7t c\u1EADu."
+  autoProgressLines: 000000000000
+  endDialogueLines: 000000000101
+  autoProgressDelay: 10
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - "V\xE2ng, ch\xE1u \u0111ang t\xECm l\u1EC5 v\u1EADt. Ch\xFA ch\u1EC9 gi\xFAp
+      ch\xE1u v\u1EDBi \u1EA1?"
+    - "Ch\xE1u ch\u1EC9 \u0111i ngang th\xF4i, kh\xF4ng c\xF3 g\xEC \u0111\xE2u \u1EA1"
+    nextDialogueIndexes: 0100000005000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}

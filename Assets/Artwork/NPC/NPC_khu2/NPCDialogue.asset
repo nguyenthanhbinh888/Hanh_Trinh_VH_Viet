@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a26812c7a4507547b625dff00ef2336, type: 3}
+  m_Name: NPCDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: "C\xF4 L\u1EC7 Th\u1EE7y"
+  npcPortrait: {fileID: 4174972611578127804, guid: cd9e37aa940b7974e8b258cb0932e4af, type: 3}
+  dialogueLines:
+  - "\u0110\u1EC3 xem con \u0111\xE3 ghi nh\u1EDB \u0111\u01B0\u1EE3c g\xEC, ta s\u1EBD
+    h\u1ECFi con v\xE0i c\xE2u v\u1EC1 cu\u1ED9c kh\u1EDFi ngh\u0129a. Con c\u1EE9
+    tr\u1EA3 l\u1EDDi theo hi\u1EC3u bi\u1EBFt c\u1EE7a m\xECnh, sai c\u0169ng kh\xF4ng
+    sao, ta s\u1EBD gi\u1EA3i th\xEDch th\xEAm."
+  - "C\xE2u 1: Kh\u1EDFi ngh\u0129a Hai B\xE0 Tr\u01B0ng b\xF9ng n\u1ED5 v\xE0o n\u0103m
+    n\xE0o?"
+  - "Kh\xF4ng ph\u1EA3i 938 \u0111\xE2u, n\u0103m \u0111\xF3 l\xE0 chi\u1EBFn th\u1EAFng
+    B\u1EA1ch \u0110\u1EB1ng c\u1EE7a Ng\xF4 Quy\u1EC1n. Kh\u1EDFi ngh\u0129a Hai
+    B\xE0 Tr\u01B0ng b\u1EAFt \u0111\u1EA7u t\u1EEB n\u0103m 40 sau C\xF4ng nguy\xEAn.
+    Nh\u01B0ng kh\xF4ng sao, mi\u1EC5n l\xE0 b\xE2y gi\u1EDD con \u0111\xE3 nh\u1EDB."
+  - "\u0110\xFAng r\u1ED3i, n\u0103m 40 sau C\xF4ng nguy\xEAn. Ch\u1EC9 trong th\u1EDDi
+    gian ng\u1EAFn, Hai B\xE0 \u0111\xE3 gi\u1EA3i ph\xF3ng \u0111\u01B0\u1EE3c 65
+    th\xE0nh tr\xEC. "
+  - "C\xE2u 2: Nh\xE2n v\u1EADt l\u1ECBch s\u1EED n\xE0o l\xE0 t\u1EA5m g\u01B0\u01A1ng
+    ti\xEAu bi\u1EC3u trong cu\u1ED9c \u0111\u1EA5u tranh ch\u1ED1ng B\u1EAFc thu\u1ED9c?"
+  - "Ch\u01B0a \u0111\xFAng r\u1ED3i. Tr\u1EA7n H\u01B0ng \u0110\u1EA1o l\xE0 anh
+    h\xF9ng th\u1EDDi Tr\u1EA7n ch\u1ED1ng qu\xE2n Nguy\xEAn M\xF4ng, kh\xF4ng ph\u1EA3i
+    th\u1EDDi B\u1EAFc thu\u1ED9c."
+  - "Ch\xEDnh x\xE1c, Hai B\xE0 Tr\u01B0ng l\xE0 t\u1EA5m g\u01B0\u01A1ng ti\xEAu
+    bi\u1EC3u trong cu\u1ED9c kh\u1EDFi ngh\u0129a ch\u1ED1ng \xE1ch \u0111\xF4 h\u1ED9
+    nh\xE0 H\xE1n."
+  autoProgressLines: 00000000000000
+  endDialogueLines: 00000000000000
+  autoProgressDelay: 10
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - "A: N\u0103m 40 sau C\xF4ng nguy\xEAn."
+    - "B: N\u0103m 938, gi\u1ED1ng nh\u01B0 chi\u1EBFn th\u1EAFng B\u1EA1ch \u0110\u1EB1ng."
+    nextDialogueIndexes: 0300000002000000
+    givesQuest: 0000
+  - dialogueIndex: 4
+    choices:
+    - "A. Tr\u1EA7n H\u01B0ng \u0110\u1EA1o"
+    - "B. Hai B\xE0 Tr\u01B0ng"
+    nextDialogueIndexes: 0500000006000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}
